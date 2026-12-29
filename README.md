@@ -139,7 +139,7 @@ generator script, for instance, to run the generator on a local copy of the
 gir files:
 
 ```bash
-$ python3 generator.py --gir-files-directory ../gir-files/
+$ python3 generator.py --gir-files-directories ../gir-files/
 ```
 
 See `python3 generator.py --help` for more details.
